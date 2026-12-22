@@ -1,0 +1,5 @@
+# Audio: none yet (see HANDOFF.md)
+audio/
+infra/node_modules
+infra/cdk.out
+infra/cdk.context.json
